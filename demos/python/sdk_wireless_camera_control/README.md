@@ -119,6 +119,14 @@ Connect to the GoPro's Wi-Fi AP and maintain the connection:
 $ gopro-wifi
 ```
 
+Offload new GoPro clips into date-sorted folders for Wondershare Filmora (read-only on the camera SD card):
+
+```bash
+$ gopro-filmora-sync --transport usb --output-dir filmora_offload --dry-run
+```
+
+See [Filmora Windows workflow](docs/filmora_windows.md) for install steps, USB/Wi-Fi commands, and import instructions.
+
 For more information on each, try running with help as such:
 
 ```bash
