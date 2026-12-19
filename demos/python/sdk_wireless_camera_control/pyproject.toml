@@ -33,6 +33,7 @@ gopro-preview-stream = "open_gopro.demos.gui.preview_stream:entrypoint"
 gopro-cohn = "open_gopro.demos.cohn:entrypoint"
 gopro-scan = "open_gopro.demos.scanner:entrypoint"
 gopro-dump-gatt = "open_gopro.demos.dump_gatt:entrypoint"
+gopro-filmora-sync = "open_gopro.demos.filmora_sync:entrypoint"
 
 [build-system]
 requires = ["poetry-core>=1.0.0"]

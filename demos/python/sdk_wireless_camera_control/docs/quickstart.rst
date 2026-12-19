@@ -159,6 +159,18 @@ For more information, do:
                             connected to
 
 
+Filmora Sync Demo
+-----------------
+
+The ``gopro-filmora-sync`` demo connects over USB or Wi-Fi, lists camera media, and downloads only new clips
+into ``<output_dir>/YYYY-MM-DD/`` folders with JSON and CSV manifests. Camera media is never deleted.
+See ``docs/filmora_windows.md`` for the Windows + Wondershare Filmora workflow.
+
+.. code-block:: console
+
+    $ gopro-filmora-sync --transport usb --output-dir filmora_offload --dry-run
+
+
 Graphical User Interface (GUI) Demos
 ====================================
 
